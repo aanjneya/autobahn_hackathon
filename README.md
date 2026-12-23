@@ -51,7 +51,7 @@ python src/model.py
 
 ## Setup
 
-Requires Python 3 (developed against 3.14).
+Requires Python3 (developed against 3.14).
 
 ```bash
 pip install -r requirements.txt
